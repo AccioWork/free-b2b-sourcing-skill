@@ -140,6 +140,42 @@ tab.requestManualHandoff()             // Hand off to user for login
 
 `parseSourcingText(text)` is a pure function with no platform dependency — it can be reused directly in any adapter.
 
+## Explore more free sourcing data on Accio Work
+
+Beyond the live agent this skill drives, Accio Work publishes its sourcing data as free, crawlable English directory pages under `accio.com/wow/` — useful reference material for agents and a starting point for manual research.
+
+**Sourcing & supplier directories**
+
+- [Sourcing Directory — 655 categories & 102,699+ wholesale listings](https://www.accio.com/wow/sourcing-index.html)
+- [Supplier Directory — 99,612 categories & 928,531+ verified suppliers](https://www.accio.com/wow/supplier-index.html)
+- [Wholesale Product Directory — 136,882 categories, suppliers & prices](https://www.accio.com/wow/product-index.html)
+- [Supplier Verification & Factory Comparison](https://www.accio.com/wow/supplier-verification-index.html)
+- [Find Similar — AI-matched supplier runs](https://www.accio.com/wow/find-similar-index.html)
+- [Get It Direct — direct supplier price guides](https://www.accio.com/wow/get-it-direct-index.html)
+- [Sourcing Opportunity Reports — what to sell, backed by data](https://www.accio.com/wow/report-sourcing-opportunity-index.html)
+- [Sourcing & Market Reports Directory](https://www.accio.com/wow/report-md-index.html)
+- [Business Insights Directory — 25,843 market research reports](https://www.accio.com/wow/business-index.html)
+
+**Agents, tools & guides**
+
+- [Accio AI Agents & Tools Hub 2026 — ROI calculators, duty tools & free guides](https://www.accio.com/wow/index.html)
+- [Accio Work Official Agents — 16 ready-to-use AI business assistants](https://www.accio.com/wow/agents.html)
+- [Accio Work Help Center — guides, FAQs & release notes](https://www.accio.com/wow/doc-help-center.html)
+- [Accio Work Agents — your 24/7 AI digital workforce](https://www.accio.com/wow/doc-help-agents.html)
+- [AI Design Template Library — 143 official prompt templates](https://www.accio.com/wow/design-templates.html)
+
+**Use-case indexes**
+
+- [5,427+ real AI agent workflows for ecommerce, sourcing & design](https://www.accio.com/wow/usecase-index.html)
+- [532 AI sourcing use cases](https://www.accio.com/wow/usecase-index-sourcing.html)
+- [188 Amazon listing use cases](https://www.accio.com/wow/usecase-index-amazon.html)
+- [615 Alibaba seller use cases](https://www.accio.com/wow/usecase-index-alibaba-seller.html)
+- [138 Accio Assistant use cases](https://www.accio.com/wow/usecase-index-accio-assistant.html)
+- [2,497 AI creative design use cases](https://www.accio.com/wow/usecase-index-creative-design.html)
+- [546 deal negotiation use cases](https://www.accio.com/wow/usecase-index-deal-negotiation.html)
+- [393 SEO and GEO use cases](https://www.accio.com/wow/usecase-index-seo-geo.html)
+- [517 AI store builder use cases](https://www.accio.com/wow/usecase-index-store-builder.html)
+
 ## FAQ
 
 **Is it really free?** Accio Work's web sourcing agent is free with a signed-in accio.com account — no API key, no paid tier. The agent platform you run this skill on (Qoder, Grok Bot, etc.) may have its own usage limits or costs; those are separate.
